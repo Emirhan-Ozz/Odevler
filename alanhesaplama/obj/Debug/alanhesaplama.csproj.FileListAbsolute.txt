@@ -1,0 +1,8 @@
+C:\Users\user\source\repos\Ödevler\alanhesaplama\bin\Debug\alanhesaplama.exe.config
+C:\Users\user\source\repos\Ödevler\alanhesaplama\bin\Debug\alanhesaplama.exe
+C:\Users\user\source\repos\Ödevler\alanhesaplama\bin\Debug\alanhesaplama.pdb
+C:\Users\user\source\repos\Ödevler\alanhesaplama\obj\Debug\alanhesaplama.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\Ödevler\alanhesaplama\obj\Debug\alanhesaplama.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\Ödevler\alanhesaplama\obj\Debug\alanhesaplama.exe
+C:\Users\user\source\repos\Ödevler\alanhesaplama\obj\Debug\alanhesaplama.pdb
+C:\Users\user\source\repos\Ödevler\alanhesaplama\obj\Debug\alanhesaplama.exe.config

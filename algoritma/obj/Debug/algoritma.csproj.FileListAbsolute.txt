@@ -1,0 +1,8 @@
+C:\Users\user\source\repos\Ödevler\algoritma\bin\Debug\algoritma.exe.config
+C:\Users\user\source\repos\Ödevler\algoritma\bin\Debug\algoritma.exe
+C:\Users\user\source\repos\Ödevler\algoritma\bin\Debug\algoritma.pdb
+C:\Users\user\source\repos\Ödevler\algoritma\obj\Debug\algoritma.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\Ödevler\algoritma\obj\Debug\algoritma.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\Ödevler\algoritma\obj\Debug\algoritma.exe
+C:\Users\user\source\repos\Ödevler\algoritma\obj\Debug\algoritma.pdb
+C:\Users\user\source\repos\Ödevler\algoritma\obj\Debug\algoritma.exe.config

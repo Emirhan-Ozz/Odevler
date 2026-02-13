@@ -1,0 +1,7 @@
+C:\Users\user\source\repos\Ödevler\üçgencizme\bin\Debug\üçgencizme.exe.config
+C:\Users\user\source\repos\Ödevler\üçgencizme\bin\Debug\üçgencizme.exe
+C:\Users\user\source\repos\Ödevler\üçgencizme\bin\Debug\üçgencizme.pdb
+C:\Users\user\source\repos\Ödevler\üçgencizme\obj\Debug\üçgencizme.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\Ödevler\üçgencizme\obj\Debug\üçgencizme.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\Ödevler\üçgencizme\obj\Debug\üçgencizme.exe
+C:\Users\user\source\repos\Ödevler\üçgencizme\obj\Debug\üçgencizme.pdb

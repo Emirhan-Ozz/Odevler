@@ -1,0 +1,7 @@
+C:\Users\user\source\repos\Ödevler\dairecizme\bin\Debug\dairecizme.exe.config
+C:\Users\user\source\repos\Ödevler\dairecizme\bin\Debug\dairecizme.exe
+C:\Users\user\source\repos\Ödevler\dairecizme\bin\Debug\dairecizme.pdb
+C:\Users\user\source\repos\Ödevler\dairecizme\obj\Debug\dairecizme.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\Ödevler\dairecizme\obj\Debug\dairecizme.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\Ödevler\dairecizme\obj\Debug\dairecizme.exe
+C:\Users\user\source\repos\Ödevler\dairecizme\obj\Debug\dairecizme.pdb

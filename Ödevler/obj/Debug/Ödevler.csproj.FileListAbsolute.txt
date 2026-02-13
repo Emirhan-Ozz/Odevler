@@ -1,0 +1,8 @@
+C:\Users\user\source\repos\Ödevler\Ödevler\bin\Debug\Ödevler.exe.config
+C:\Users\user\source\repos\Ödevler\Ödevler\bin\Debug\Ödevler.exe
+C:\Users\user\source\repos\Ödevler\Ödevler\bin\Debug\Ödevler.pdb
+C:\Users\user\source\repos\Ödevler\Ödevler\obj\Debug\Ödevler.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\Ödevler\Ödevler\obj\Debug\Ödevler.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\Ödevler\Ödevler\obj\Debug\Ödevler.exe
+C:\Users\user\source\repos\Ödevler\Ödevler\obj\Debug\Ödevler.pdb
+C:\Users\user\source\repos\Ödevler\Ödevler\obj\Debug\Ödevler.exe.config

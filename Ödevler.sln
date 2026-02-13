@@ -1,0 +1,57 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "fibonacciort", "Ödevler\fibonacciort.csproj", "{1F61FB9F-6B59-4744-A963-92F467831143}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "üçgencizme", "üçgencizme\üçgencizme.csproj", "{0E8FD4D1-4A45-4387-A510-155E67738C72}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "dairecizme", "dairecizme\dairecizme.csproj", "{5D735F49-3D0D-4F96-A937-D06E4B2D5E6E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "terstenyazdırma", "terstenyazdırma\terstenyazdırma.csproj", "{E1AA5971-9B79-4C45-8CDB-AAA7C315A856}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "algoritma", "algoritma\algoritma.csproj", "{72B48402-8ECA-429C-B982-794D37F1B090}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "alanhesaplama", "alanhesaplama\alanhesaplama.csproj", "{27D39C22-9A22-4FEC-9A76-4F4F36DF6F38}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1F61FB9F-6B59-4744-A963-92F467831143}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1F61FB9F-6B59-4744-A963-92F467831143}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1F61FB9F-6B59-4744-A963-92F467831143}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1F61FB9F-6B59-4744-A963-92F467831143}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0E8FD4D1-4A45-4387-A510-155E67738C72}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0E8FD4D1-4A45-4387-A510-155E67738C72}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0E8FD4D1-4A45-4387-A510-155E67738C72}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0E8FD4D1-4A45-4387-A510-155E67738C72}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5D735F49-3D0D-4F96-A937-D06E4B2D5E6E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5D735F49-3D0D-4F96-A937-D06E4B2D5E6E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5D735F49-3D0D-4F96-A937-D06E4B2D5E6E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5D735F49-3D0D-4F96-A937-D06E4B2D5E6E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E1AA5971-9B79-4C45-8CDB-AAA7C315A856}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E1AA5971-9B79-4C45-8CDB-AAA7C315A856}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E1AA5971-9B79-4C45-8CDB-AAA7C315A856}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E1AA5971-9B79-4C45-8CDB-AAA7C315A856}.Release|Any CPU.Build.0 = Release|Any CPU
+		{72B48402-8ECA-429C-B982-794D37F1B090}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{72B48402-8ECA-429C-B982-794D37F1B090}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{72B48402-8ECA-429C-B982-794D37F1B090}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{72B48402-8ECA-429C-B982-794D37F1B090}.Release|Any CPU.Build.0 = Release|Any CPU
+		{27D39C22-9A22-4FEC-9A76-4F4F36DF6F38}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{27D39C22-9A22-4FEC-9A76-4F4F36DF6F38}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{27D39C22-9A22-4FEC-9A76-4F4F36DF6F38}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{27D39C22-9A22-4FEC-9A76-4F4F36DF6F38}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {82366156-137A-446A-9907-F276222B93BD}
+	EndGlobalSection
+EndGlobal
