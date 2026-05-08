@@ -1,0 +1,7 @@
+C:\Users\Encorist\source\repos\sessizharf\sessizharf\bin\Debug\sessizharf.exe.config
+C:\Users\Encorist\source\repos\sessizharf\sessizharf\bin\Debug\sessizharf.exe
+C:\Users\Encorist\source\repos\sessizharf\sessizharf\bin\Debug\sessizharf.pdb
+C:\Users\Encorist\source\repos\sessizharf\sessizharf\obj\Debug\sessizharf.csproj.AssemblyReference.cache
+C:\Users\Encorist\source\repos\sessizharf\sessizharf\obj\Debug\sessizharf.csproj.CoreCompileInputs.cache
+C:\Users\Encorist\source\repos\sessizharf\sessizharf\obj\Debug\sessizharf.exe
+C:\Users\Encorist\source\repos\sessizharf\sessizharf\obj\Debug\sessizharf.pdb
