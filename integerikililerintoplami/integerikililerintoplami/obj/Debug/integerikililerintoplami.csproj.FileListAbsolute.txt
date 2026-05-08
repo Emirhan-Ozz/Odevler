@@ -1,0 +1,7 @@
+C:\Users\Encorist\source\repos\integerikililerintoplami\integerikililerintoplami\bin\Debug\integerikililerintoplami.exe.config
+C:\Users\Encorist\source\repos\integerikililerintoplami\integerikililerintoplami\bin\Debug\integerikililerintoplami.exe
+C:\Users\Encorist\source\repos\integerikililerintoplami\integerikililerintoplami\bin\Debug\integerikililerintoplami.pdb
+C:\Users\Encorist\source\repos\integerikililerintoplami\integerikililerintoplami\obj\Debug\integerikililerintoplami.csproj.AssemblyReference.cache
+C:\Users\Encorist\source\repos\integerikililerintoplami\integerikililerintoplami\obj\Debug\integerikililerintoplami.csproj.CoreCompileInputs.cache
+C:\Users\Encorist\source\repos\integerikililerintoplami\integerikililerintoplami\obj\Debug\integerikililerintoplami.exe
+C:\Users\Encorist\source\repos\integerikililerintoplami\integerikililerintoplami\obj\Debug\integerikililerintoplami.pdb
