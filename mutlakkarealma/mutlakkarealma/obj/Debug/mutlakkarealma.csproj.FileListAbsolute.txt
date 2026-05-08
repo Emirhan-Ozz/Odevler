@@ -1,0 +1,7 @@
+C:\Users\Encorist\source\repos\mutlakkarealma\mutlakkarealma\bin\Debug\mutlakkarealma.exe.config
+C:\Users\Encorist\source\repos\mutlakkarealma\mutlakkarealma\bin\Debug\mutlakkarealma.exe
+C:\Users\Encorist\source\repos\mutlakkarealma\mutlakkarealma\bin\Debug\mutlakkarealma.pdb
+C:\Users\Encorist\source\repos\mutlakkarealma\mutlakkarealma\obj\Debug\mutlakkarealma.csproj.AssemblyReference.cache
+C:\Users\Encorist\source\repos\mutlakkarealma\mutlakkarealma\obj\Debug\mutlakkarealma.csproj.CoreCompileInputs.cache
+C:\Users\Encorist\source\repos\mutlakkarealma\mutlakkarealma\obj\Debug\mutlakkarealma.exe
+C:\Users\Encorist\source\repos\mutlakkarealma\mutlakkarealma\obj\Debug\mutlakkarealma.pdb
