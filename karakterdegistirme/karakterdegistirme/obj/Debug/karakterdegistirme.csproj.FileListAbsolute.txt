@@ -1,0 +1,7 @@
+C:\Users\Encorist\source\repos\karakterdegistirme\karakterdegistirme\bin\Debug\karakterdegistirme.exe.config
+C:\Users\Encorist\source\repos\karakterdegistirme\karakterdegistirme\bin\Debug\karakterdegistirme.exe
+C:\Users\Encorist\source\repos\karakterdegistirme\karakterdegistirme\bin\Debug\karakterdegistirme.pdb
+C:\Users\Encorist\source\repos\karakterdegistirme\karakterdegistirme\obj\Debug\karakterdegistirme.csproj.AssemblyReference.cache
+C:\Users\Encorist\source\repos\karakterdegistirme\karakterdegistirme\obj\Debug\karakterdegistirme.csproj.CoreCompileInputs.cache
+C:\Users\Encorist\source\repos\karakterdegistirme\karakterdegistirme\obj\Debug\karakterdegistirme.exe
+C:\Users\Encorist\source\repos\karakterdegistirme\karakterdegistirme\obj\Debug\karakterdegistirme.pdb
