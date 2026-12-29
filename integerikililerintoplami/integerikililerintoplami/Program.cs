@@ -13,7 +13,13 @@ namespace integerikililerintoplami
             Console.WriteLine("Sayıları giriniz:");
             string input = Console.ReadLine();
 
-            string[] sayilar = input.Split(' ');
+            string[] sayilar = input.Split(new[] { ' ' }, StringSplitOptions.RemoveEmptyEntries);
+
+            if (sayilar.Length % 2 != 0)
+            {
+                Console.WriteLine("Lütfen çift sayıda değer giriniz.");
+                return;
+            }
 
             for (int i = 0; i < sayilar.Length; i += 2)
             {
@@ -24,11 +30,11 @@ namespace integerikililerintoplami
 
                 if (sayi1 == sayi2)
                 {
-                    Console.Write(toplam * toplam);
+                    Console.Write(toplam * toplam + " ");
                 }
                 else
                 {
-                    Console.Write(toplam);
+                    Console.Write(toplam + " ");
                 }
             }
         }

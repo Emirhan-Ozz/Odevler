@@ -20,9 +20,9 @@ namespace Ödevler
 
                     if (yaricap > 0)
                     {
-                        Console.WriteLine("Lütfen 0'dan büyük bir değer giriniz.");
                         break;
                     }
+                    Console.WriteLine("Lütfen 0'dan büyük bir değer giriniz.");
                 }
                 catch
                 {
@@ -31,7 +31,7 @@ namespace Ödevler
             }
             DaireCizme cizici = new DaireCizme();
             cizici.DaireyiOlustur(yaricap);
-            Console.WriteLine("Çıkmak için entera basın.");
+            Console.WriteLine("Çıkmak için Enter'a basın.");
             Console.ReadLine();
         }
     }

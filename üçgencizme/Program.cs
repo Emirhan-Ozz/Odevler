@@ -21,6 +21,7 @@ namespace Ödevler
             while (sayi <= 0)
             {
                 Console.Write("Lütfen pozitif bir tam sayı girin: ");
+                sayi = Convert.ToInt32(Console.ReadLine());
             }
             return sayi;
         }

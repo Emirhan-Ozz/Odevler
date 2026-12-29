@@ -7,7 +7,7 @@ Patika.dev C# ve nesne tabanlı programlama ödevlerim. Hepsi konsol uygulaması
 | `alanhesaplama` | Daire, üçgen, kare, dikdörtgen ve küp için hesaplama |
 | `algoritma` | Kelime ve sayı çiftlerini işleyen algoritma sorusu |
 | `dairecizme` | Konsola daire çizme |
-| `üçgencizme`, `üçgençizme` | Konsola üçgen çizme |
+| `üçgencizme` | Konsola üçgen çizme |
 | `integerikililerintoplami` | Sayı ikililerinin toplamı |
 | `karakterdegistirme` | Kelimelerde karakter değiştirme |
 | `mutlakkarealma` | Mutlak kare alma |
